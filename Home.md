@@ -4,4 +4,4 @@ This project was started after I had finished making my game as a final project 
 
 As such, these docs will be faced towards those who have just taken their AP examn for APCSA. 
 
-To get started, check out the getting started page.
+To get started, check out the Project Setup page.
