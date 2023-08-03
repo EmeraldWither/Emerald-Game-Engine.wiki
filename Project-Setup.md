@@ -45,6 +45,46 @@ There will be 3 jar files created.
 > You can find the full Game Engine (api + impl) jar file under: `PROJECT_HOME/build/libs/Emerald-Game-Engine.jar`
 
 
-# Project Setup
+# IDE Setup
  
 ## Gradle
+You can use gradle if you used the `publishToMavenLocal` gradle task. 
+
+
+You can create a normal Java Gradle project in your IDE. 
+The following documentation assumes that you are using the Kotlin DSL, and Java 8.
+
+After setting up the project, modify your `build.gradle.kts` with the following: 
+
+```kotlin
+plugins {
+    id("application")
+    id("java")
+    id("idea")
+}
+
+repositories {
+    mavenCentral()
+    mavenLocal()
+}
+
+dependencies {
+    implementation("org.emeraldcraft.engine:api:0.1")
+    runtimeOnly("org.emeraldcraft.engine:engine:0.1")
+}
+application {
+    mainClass.set("org.example.Main")
+}
+idea {
+    module {
+        isDownloadSources = true
+        isDownloadJavadoc = true
+    }
+}
+
+group = "org.example"
+version = "0.1"
+```
+
+From here, make a `Main` class, under `src/java/main/org.example.Main`.
+If you wish to use a different package name, then change it under `mainClass.set()`.
