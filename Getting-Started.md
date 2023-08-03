@@ -12,7 +12,9 @@ This guide will assume that you are using Azul Zulu as your JDK.
 
 To get started with the code, you can either build the code yourself, or use the prebuilt source jars. 
 
-# Building from Source
+# Obtaining Code
+
+## Compiling from source
 
 To get started, clone the repo.
 
@@ -20,7 +22,7 @@ To get started, clone the repo.
 
 > `$ cd Emerald-Game-Engine`
 
-## Maven
+### Maven
 This command will publish the library to your local Maven Repo for use with Gradle. 
 
 > Unix: `$ ./gradlew publishToMavenLocal`
@@ -28,7 +30,7 @@ This command will publish the library to your local Maven Repo for use with Grad
 > Windows: `$ gradlew publishToMavenLocal`
 
 
-## Jar File
+### Jar File
 You can also create a jar file, and then add it manually to your IDE as well.
 
 > Unix: `$ ./gradlew jar`
@@ -42,3 +44,7 @@ There will be 3 jar files created.
 
 > You can find the full Game Engine (api + impl) jar file under: `PROJECT_HOME/build/libs/Emerald-Game-Engine.jar`
 
+
+# Project Setup
+ 
+## Gradle
